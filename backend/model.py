@@ -3,15 +3,9 @@ import os
 from langchain_groq import ChatGroq
 from dotenv import load_dotenv
 
-# if "GROQ_API_KEY" not in os.environ:
-#     os.environ["GROQ_API_KEY"] = getpass.getpass("Enter your Groq API key: ")
 
-# # os.environ["GROQ_API_KEY"] = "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"
 load_dotenv()
 
-# client = ChatGroq(
-#     api_key=os.environ.get("GROQ_API_KEY"),
-# )
 
 llm = ChatGroq(
     model="llama-3.3-70b-versatile",
